@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">News Hub</string>
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="email">邮箱</string>
+    <string name="password">密码</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="username">用户名</string>
+    <string name="remember_me">记住我</string>
+    <string name="forgot_password">忘记密码？</string>
+    <string name="no_account">没有账户？</string>
+    <string name="have_account">已有账户？</string>
+    <string name="terms_agree">我已阅读并同意用户协议</string>
+    <string name="news_loading">加载新闻中...</string>
+    <string name="news_update_success">新闻已更新</string>
+    <string name="news_update_failed">更新失败</string>
+    <string name="pull_to_refresh">下拉刷新</string>
+    <string name="settings">设置</string>
+    <string name="logout">退出登录</string>
+    <string name="search_hint">搜索新闻...</string>
+</resources>
